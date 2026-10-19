@@ -1,0 +1,168 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1590' height='874' viewBox='0 0 1590 874'>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<text x='20' y='38' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='18' font-weight='bold' text-anchor='start' fill='#222222'>Contoso head office</text>
+<rect x='20' y='55' width='1250' height='94' fill='#fafafa'/>
+<text x='30' y='106' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='bold' text-anchor='start' fill='#888888'>INTERNET</text>
+<rect x='20' y='189' width='1250' height='94' fill='#fafafa'/>
+<text x='30' y='240' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='bold' text-anchor='start' fill='#888888'>WAN</text>
+<rect x='20' y='323' width='1250' height='94' fill='#fafafa'/>
+<text x='30' y='374' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='bold' text-anchor='start' fill='#888888'>SECURITY</text>
+<rect x='20' y='457' width='1250' height='94' fill='#fafafa'/>
+<text x='30' y='508' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='bold' text-anchor='start' fill='#888888'>CORE</text>
+<rect x='20' y='591' width='1250' height='94' fill='#fafafa'/>
+<text x='30' y='642' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='bold' text-anchor='start' fill='#888888'>ACCESS</text>
+<rect x='20' y='725' width='1250' height='94' fill='#fafafa'/>
+<text x='30' y='776' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='bold' text-anchor='start' fill='#888888'>EDGE</text>
+<line x1='585' y1='102' x2='585' y2='236' stroke='#b85450' stroke-width='2' stroke-dasharray='6 4'/>
+<line x1='775' y1='102' x2='775' y2='236' stroke='#b85450' stroke-width='2' stroke-dasharray='6 4'/>
+<line x1='585' y1='236' x2='775' y2='236' stroke='#b85450' stroke-width='1' stroke-dasharray='2 3'/>
+<line x1='585' y1='236' x2='585' y2='370' stroke='#666666' stroke-width='1'/>
+<line x1='775' y1='236' x2='775' y2='370' stroke='#666666' stroke-width='1'/>
+<line x1='585' y1='370' x2='775' y2='370' stroke='#b85450' stroke-width='1' stroke-dasharray='2 3'/>
+<line x1='585' y1='370' x2='585' y2='504' stroke='#333333' stroke-width='2'/>
+<line x1='775' y1='370' x2='775' y2='504' stroke='#333333' stroke-width='2'/>
+<line x1='585' y1='504' x2='775' y2='504' stroke='#333333' stroke-width='4'/>
+<line x1='585' y1='504' x2='395' y2='638' stroke='#333333' stroke-width='2'/>
+<line x1='775' y1='504' x2='585' y2='638' stroke='#333333' stroke-width='2'/>
+<line x1='395' y1='638' x2='585' y2='638' stroke='#b85450' stroke-width='1' stroke-dasharray='2 3'/>
+<line x1='775' y1='504' x2='965' y2='638' stroke='#666666' stroke-width='1'/>
+<line x1='585' y1='504' x2='205' y2='638' stroke='#333333' stroke-width='4'/>
+<line x1='775' y1='504' x2='1155' y2='638' stroke='#333333' stroke-width='4'/>
+<line x1='585' y1='504' x2='775' y2='638' stroke='#333333' stroke-width='2'/>
+<line x1='205' y1='638' x2='300' y2='772' stroke='#333333' stroke-width='2'/>
+<line x1='205' y1='638' x2='490' y2='772' stroke='#666666' stroke-width='1'/>
+<line x1='1155' y1='638' x2='870' y2='772' stroke='#333333' stroke-width='2'/>
+<line x1='1155' y1='638' x2='1060' y2='772' stroke='#666666' stroke-width='1'/>
+<line x1='775' y1='638' x2='680' y2='772' stroke='#333333' stroke-width='2'/>
+<line x1='775' y1='638' x2='775' y2='504' stroke='#666666' stroke-width='1'/>
+<ellipse cx='585' cy='102' rx='75' ry='32' fill='#f5f5f5' stroke='#666666'/>
+<text x='585' y='99' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#222222'>isp-a</text>
+<text x='585' y='113' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>Fibre, 1 Gb</text>
+<ellipse cx='775' cy='102' rx='75' ry='32' fill='#f5f5f5' stroke='#666666'/>
+<text x='775' y='99' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#222222'>isp-b</text>
+<text x='775' y='113' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>FTTC backup</text>
+<rect x='510' y='204' width='150' height='64' rx='8' fill='#dae8fc' stroke='#6c8ebf'/>
+<text x='585' y='233' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#222222'>rtr-a</text>
+<text x='585' y='247' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>Edge router (VRRP primary)</text>
+<rect x='700' y='204' width='150' height='64' rx='8' fill='#dae8fc' stroke='#6c8ebf'/>
+<text x='775' y='233' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#222222'>rtr-b</text>
+<text x='775' y='247' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>Edge router (VRRP backup)</text>
+<rect x='510' y='338' width='150' height='64' rx='8' fill='#f8cecc' stroke='#b85450'/>
+<text x='585' y='360' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#222222'>fw01</text>
+<text x='585' y='374' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>NGFW (active)</text>
+<text x='585' y='388' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>10.99.0.2</text>
+<rect x='700' y='338' width='150' height='64' rx='8' fill='#f8cecc' stroke='#b85450'/>
+<text x='775' y='360' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#222222'>fw02</text>
+<text x='775' y='374' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>NGFW (passive)</text>
+<text x='775' y='388' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>10.99.0.3</text>
+<rect x='510' y='472' width='150' height='64' rx='8' fill='#d5e8d4' stroke='#82b366'/>
+<text x='585' y='494' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#222222'>core01</text>
+<text x='585' y='508' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>Core switch</text>
+<text x='585' y='522' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>10.99.0.11</text>
+<rect x='700' y='472' width='150' height='64' rx='8' fill='#d5e8d4' stroke='#82b366'/>
+<text x='775' y='494' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#222222'>core02</text>
+<text x='775' y='508' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>Core switch</text>
+<text x='775' y='522' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>10.99.0.12</text>
+<rect x='320' y='606' width='150' height='64' rx='8' fill='#fff2cc' stroke='#d6b656'/>
+<text x='395' y='628' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#222222'>hv01</text>
+<text x='395' y='642' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>Hyper-V host</text>
+<text x='395' y='656' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>10.99.0.21</text>
+<rect x='510' y='606' width='150' height='64' rx='8' fill='#fff2cc' stroke='#d6b656'/>
+<text x='585' y='628' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#222222'>hv02</text>
+<text x='585' y='642' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>Hyper-V host</text>
+<text x='585' y='656' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>10.99.0.22</text>
+<rect x='890' y='606' width='150' height='64' rx='8' fill='#ffe6cc' stroke='#d79b00'/>
+<text x='965' y='628' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#222222'>nas01</text>
+<text x='965' y='642' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>Backup NAS</text>
+<text x='965' y='656' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>10.99.0.25</text>
+<rect x='130' y='606' width='150' height='64' rx='8' fill='#d5e8d4' stroke='#82b366'/>
+<text x='205' y='628' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#222222'>sw-block-a</text>
+<text x='205' y='642' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>48-port PoE</text>
+<text x='205' y='656' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>10.99.0.31</text>
+<rect x='1080' y='606' width='150' height='64' rx='8' fill='#d5e8d4' stroke='#82b366'/>
+<text x='1155' y='628' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#222222'>sw-block-b</text>
+<text x='1155' y='642' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>48-port PoE</text>
+<text x='1155' y='656' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>10.99.0.32</text>
+<rect x='700' y='606' width='150' height='64' rx='8' fill='#d5e8d4' stroke='#82b366'/>
+<text x='775' y='628' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#222222'>sw-library</text>
+<text x='775' y='642' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>24-port PoE</text>
+<text x='775' y='656' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>10.99.0.33</text>
+<rect x='225' y='740' width='150' height='64' rx='8' fill='#e1d5e7' stroke='#9673a6'/>
+<text x='300' y='769' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#222222'>ap-block-a</text>
+<text x='300' y='783' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>12 access points</text>
+<rect x='415' y='740' width='150' height='64' rx='8' fill='#f5f5f5' stroke='#666666'/>
+<text x='490' y='769' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#222222'>phones</text>
+<text x='490' y='783' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>Desk phones</text>
+<rect x='795' y='740' width='150' height='64' rx='8' fill='#e1d5e7' stroke='#9673a6'/>
+<text x='870' y='769' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#222222'>ap-block-b</text>
+<text x='870' y='783' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>10 access points</text>
+<rect x='985' y='740' width='150' height='64' rx='8' fill='#f5f5f5' stroke='#666666'/>
+<text x='1060' y='769' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#222222'>printers</text>
+<text x='1060' y='783' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>MFD printers</text>
+<rect x='605' y='740' width='150' height='64' rx='8' fill='#e1d5e7' stroke='#9673a6'/>
+<text x='680' y='769' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#222222'>ap-library</text>
+<text x='680' y='783' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' font-weight='normal' text-anchor='middle' fill='#222222'>4 access points</text>
+<rect x='664' y='227' width='32' height='16' fill='#ffffff' opacity='0.9'/>
+<text x='680' y='239' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='#444444'>VRRP</text>
+<rect x='560' y='294' width='50' height='16' fill='#ffffff' opacity='0.9'/>
+<text x='585' y='306' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='#444444'>outside</text>
+<rect x='750' y='294' width='50' height='16' fill='#ffffff' opacity='0.9'/>
+<text x='775' y='306' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='#444444'>outside</text>
+<rect x='655' y='361' width='50' height='16' fill='#ffffff' opacity='0.9'/>
+<text x='680' y='373' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='#444444'>HA sync</text>
+<rect x='488' y='428' width='194' height='16' fill='#ffffff' opacity='0.9'/>
+<text x='585' y='440' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='#444444'>10G | VLAN 10,20,30,40,50,60,99</text>
+<rect x='762' y='428' width='26' height='16' fill='#ffffff' opacity='0.9'/>
+<text x='775' y='440' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='#444444'>10G</text>
+<rect x='658' y='495' width='44' height='16' fill='#ffffff' opacity='0.9'/>
+<text x='680' y='507' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='#444444'>2x 25G</text>
+<rect x='429' y='562' width='122' height='16' fill='#ffffff' opacity='0.9'/>
+<text x='490' y='574' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='#444444'>2x 10G | VLAN 40,99</text>
+<rect x='619' y='562' width='122' height='16' fill='#ffffff' opacity='0.9'/>
+<text x='680' y='574' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='#444444'>2x 10G | VLAN 40,99</text>
+<rect x='441' y='629' width='98' height='16' fill='#ffffff' opacity='0.9'/>
+<text x='490' y='641' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='#444444'>Hyper-V Replica</text>
+<rect x='845' y='562' width='50' height='16' fill='#ffffff' opacity='0.9'/>
+<text x='870' y='574' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='#444444'>VLAN 40</text>
+<rect x='373' y='562' width='44' height='16' fill='#ffffff' opacity='0.9'/>
+<text x='395' y='574' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='#444444'>2x 10G</text>
+<rect x='943' y='562' width='44' height='16' fill='#ffffff' opacity='0.9'/>
+<text x='965' y='574' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='#444444'>2x 10G</text>
+<rect x='667' y='562' width='26' height='16' fill='#ffffff' opacity='0.9'/>
+<text x='680' y='574' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='#444444'>10G</text>
+<rect x='209.5' y='696' width='86' height='16' fill='#ffffff' opacity='0.9'/>
+<text x='252.5' y='708' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='#444444'>VLAN 10,20,99</text>
+<rect x='322.5' y='696' width='50' height='16' fill='#ffffff' opacity='0.9'/>
+<text x='347.5' y='708' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='#444444'>VLAN 30</text>
+<rect x='969.5' y='696' width='86' height='16' fill='#ffffff' opacity='0.9'/>
+<text x='1012.5' y='708' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='#444444'>VLAN 10,20,99</text>
+<rect x='1082.5' y='696' width='50' height='16' fill='#ffffff' opacity='0.9'/>
+<text x='1107.5' y='708' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='#444444'>VLAN 50</text>
+<rect x='684.5' y='696' width='86' height='16' fill='#ffffff' opacity='0.9'/>
+<text x='727.5' y='708' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='#444444'>VLAN 10,20,99</text>
+<rect x='732' y='562' width='86' height='16' fill='#ffffff' opacity='0.9'/>
+<text x='775' y='574' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='#444444'>found by LLDP</text>
+<rect x='1290' y='70' width='260' height='190' fill='#ffffff' stroke='#999999'/>
+<text x='1300' y='90' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='bold' text-anchor='start' fill='#222222'>VLANs</text>
+<text x='1300' y='112' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='start' fill='#222222'>10</text>
+<text x='1335' y='112' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='start' fill='#222222'>Staff</text>
+<text x='1440' y='112' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='start' fill='#222222'>10.10.0.0/22</text>
+<text x='1300' y='132' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='start' fill='#222222'>20</text>
+<text x='1335' y='132' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='start' fill='#222222'>Guest</text>
+<text x='1440' y='132' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='start' fill='#222222'>10.20.0.0/22</text>
+<text x='1300' y='152' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='start' fill='#222222'>30</text>
+<text x='1335' y='152' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='start' fill='#222222'>Voice</text>
+<text x='1440' y='152' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='start' fill='#222222'>10.30.0.0/24</text>
+<text x='1300' y='172' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='start' fill='#222222'>40</text>
+<text x='1335' y='172' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='start' fill='#222222'>Servers</text>
+<text x='1440' y='172' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='start' fill='#222222'>10.40.0.0/24</text>
+<text x='1300' y='192' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='start' fill='#222222'>50</text>
+<text x='1335' y='192' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='start' fill='#222222'>Printers</text>
+<text x='1440' y='192' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='start' fill='#222222'>10.50.0.0/24</text>
+<text x='1300' y='212' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='start' fill='#222222'>60</text>
+<text x='1335' y='212' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='start' fill='#222222'>AV and IoT</text>
+<text x='1440' y='212' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='start' fill='#222222'>10.60.0.0/24</text>
+<text x='1300' y='232' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='start' fill='#222222'>99</text>
+<text x='1335' y='232' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='start' fill='#222222'>Management</text>
+<text x='1440' y='232' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' font-weight='normal' text-anchor='start' fill='#222222'>10.99.0.0/24</text>
+</svg>
